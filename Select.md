@@ -1,5 +1,3 @@
-# The Select Pattern
-
 The select pattern allows you to get slices of your state as RxJS observables.
 
 These plug-ins very efficiently to Angular change detection mechanism and this is the preferred approach to accessing
