@@ -1,5 +1,3 @@
-# Fractal Stores
-
 A sub-store expose the same interface as the main Redux store (`dispatch`, `select`, etc.), but is rooted in a particular
 path in your global state.
 
